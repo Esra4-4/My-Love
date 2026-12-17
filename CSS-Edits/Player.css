@@ -1,3 +1,59 @@
+@font-face {
+    font-family: "Palsam";
+    src: url(/Fonts/ResolideSerif_PERSONAL_USE_ONLY.otf);
+}
+@font-face{
+    font-family: "Egza";
+    src: url(/Fonts/خط-الاجازة.ttf);
+}
+@font-face {
+    font-family: "Zing";
+    src: url(/Fonts/ZingScriptRustSBDemo-Base.otf);
+}
+@font-face {
+    font-family: "Cheerful";
+    src: url(/Fonts/Cheerful\ Holiday.otf);
+}
+:root{
+    /* Pallete Complete */
+    --back:#f5f0e6;
+    --text:#1c1c1e;
+    --front:#800020;
+    --second:#8b5e3c;
+    --touch:#e8b4b8;
+    /* Pallete Complete */
+    /* The Bergany Pallete */
+    --bergandy-normal : #800020;
+    --bergandy-warm-dark : #6e1423 ;
+    --bergandy-bright-life : #a4243b ;
+    /* The Bergany Pallete */
+    /* The Brown Pallete */
+    --Brown-dark :#5c4033 ;
+    --Brown-mediam :#8b5e3c ;
+    --Brown-bright :#a67b5b ;
+    --Brown-sand :#c4a484 ;
+    /* The Brown Pallete */
+    /* The Pink Pallete */
+    --Pink-clean :#e8b4b8;
+    --Pink-bright :#f2c6c2;
+    --Pink-bit-dark :#d48c8c;
+    /* The Pink Pallete */
+    /* The Beige Pallete */
+    --Beige-classic :#f5f5dc;
+    --Beige-warm-bright :#f5f0e6;
+    --Beige-warm-bit-dark :#e8dcc8;
+    --Beige-sand :#d9c7a7;
+    /* The Beige Pallete */
+    /* Text Shadow*/
+    --text-shadow-one : 2px 2px 10px var(--bergandy-bright-life);
+    /* Text Shadow*/
+    /* Fonts */ 
+    --font-palasam : "Palsam",snas-serif;
+    --font-zing : "Zing",snas-serif;
+    --font-egaza : "Egza",snas-serif;
+    --font-cheer : "Cheerful" ,snas-serif;
+    /* Fonts */
+}
 @media (min-width : 320px) {
     .dad{
         width: 100%;
