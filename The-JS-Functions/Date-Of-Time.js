@@ -23,3 +23,7 @@ update();
 setInterval(update,1000);
 
 // the date man //
+
+    AOS.init({
+    duration: 1000,
+  })

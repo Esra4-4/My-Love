@@ -348,7 +348,7 @@
             text-align: center;
             position: relative;
             width: 100%;
-            height: 700px;
+            height: 755px;
             border-bottom: 3px solid var(--bergandy-normal);
         }
         .aglimpseofus h1{
@@ -357,32 +357,32 @@
             font-size: 40px;
         }
         .aglimpseofus .cardone img{
-            width: 200px;
+            width: 250px;
             position: absolute;
             left: 30px;
-            top: 60px;
+            top: 10px;
             transform: rotate(-15deg);
             border-radius: 10px;
         }
         .aglimpseofus .cardtwo img{
-            width: 200px;
+            width: 250px;
             position: absolute;
-            top: 200px;
+            top: 190px;
             right: 30px;
             transform: rotate(15deg);
             border-radius: 10px;
         }
         .aglimpseofus .cardthree img{
-            width: 200px;
+            width: 250px;
             position: absolute;
             left: 30px;
-            bottom: 290px;
+            top: 320px;
             transform: rotate(-15deg);
             border-radius: 10px;
         }
         .aglimpseofus .cardfour img{
-            width: 200px;
-            bottom: 40px;
+            width: 190px;
+            top: 420px;
             right: 30px;
             position: absolute;
             transform: rotate(15deg);
