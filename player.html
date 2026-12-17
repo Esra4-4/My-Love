@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./CSS-Edits/Variabeles.css">
+    <link rel="stylesheet" href="./CSS-Edits/hearts-Back.css">
+    <link rel="stylesheet" href="./CSS-Edits/Player.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Player</title>
+</head>
+<body>
+    <div class="dad">
+    <div class="titleofthepage">
+        <h3 class="ad">Songs That I Love U With</h3>
+        <h4 class="bd">أغاني بحب أسمعها و أتخيلك بيها</h4>
+    </div>
+    <span class="cd"></span>
+    <div class="palyerdad">
+            <img id="image"  src="./images/disk.jpeg" alt="disk">
+            <h3 id="title"></h3>
+            <audio id="audio" src="" ></audio>
+                <input id="seek" type="range" min="0" max="100" value="0">
+                <span id="time">0:00/0:00</span>
+            <div class="players">
+                <button id="prev">◀◀</button>
+                <button id="play">▶︎</button>
+                <button id="next">▶▶</button>
+            </div>
+    </div>
+    <div class="playlist">
+
+    </div>
+    <div class="next-page">
+        <a href="./index.html" class="next">Go Back To Main</a>
+    </div>
+        <div class="hearts-bg" id="heartsBg"></div>
+    <script src="./The-JS-Functions/The-Wrap-Up.js"></script>
+    </div>
+</body>
+<script src="./The-JS-Functions/Music-Player.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</html>

@@ -1,0 +1,23 @@
+   /* ---- Floating hearts background ---- */
+.hearts-bg {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: -1;
+    overflow: hidden;
+    font-family: var(--font-palasam);
+ }
+.hearts-bg span {
+    position: absolute;
+    bottom: -80px;
+    font-size: 1.5rem;
+    opacity: 0;
+    animation: floatUp var(--d, 6s) var(--delay, 0s) ease-in infinite;
+    left: var(--l, 50%);
+ }
+ @keyframes floatUp {
+    0%   { opacity: 0; transform: translateY(0) scale(0.5) rotate(0deg); }
+    10%  { opacity: 0.7; }
+    90%  { opacity: 0.4; }
+    100% { opacity: 0; transform: translateY(-110vh) scale(1) rotate(-20deg); }
+}

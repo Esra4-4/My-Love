@@ -1,0 +1,180 @@
+@media (min-width : 320px) {
+    .dad{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction:column ;
+        font-family: var(--font-zing);
+        isolation: isolate;
+        position: relative;
+        z-index: 1;
+    }
+    /* Title Of Player Page */
+    .titleofthepage{
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin: 10px auto;
+        text-transform: uppercase;
+        color: var(--Brown-mediam);
+
+    }
+    .ad{
+        font-family: var(--font-palasam);
+    }
+    .bd{
+        font-family: var(--font-egaza);
+        font-size: 25px;
+    }
+    .cd{
+        border: solid 2px var(--Brown-dark);
+        border-radius: 15px;
+        margin: 10px auto;
+        width: 90%;
+    }
+    /* Title Of Player Page */
+   /* Music Player*/
+   .palyerdad{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-direction: column;
+    background-color: var(--Brown-mediam);
+    width: 80%;
+    margin: auto;
+    border-radius: 25px;
+    box-shadow: 10px 10px 20px var(--Brown-bright);
+    font-family: var(--font-egaza);
+   }
+   /* the image */
+   .palyerdad img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    border-radius: 50%;
+    animation: circle 3s linear infinite;
+    animation-play-state: paused;
+   }
+   #image.active {
+    animation-play-state: running;
+   }
+   @keyframes circle {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+   }
+   /* the image */
+   /* the title */
+   #title{
+    text-align: center;
+    letter-spacing: 2px;
+    font-size: 25px;
+    font-weight: 900;
+    color: var(--Beige-classic);
+   }
+   /* the title */
+   /* the seek bar */
+   #seek{
+    appearance: none;
+    width: 90%;
+    height: 5px;
+    border-radius: 25px;
+    cursor: pointer;
+    outline: none;
+    background: linear-gradient(to right , var(--bergandy-normal) 0% , var(--bergandy-bright-life) var(--progress,0%) , var(--Beige-warm-bit-dark) var(--progress , 0%) , var(--Beige-warm-bit-dark) 100%);
+   }
+   input[type="range"]::-webkit-slider-thumb{
+    appearance: none;
+    width: 15px;
+    height: 15px;
+    background-color: var(--bergandy-bright-life);
+    border-radius: 50%;
+   }
+   input[type="range"]::-moz-range-thumb{
+    appearance: none;
+    width: 15px;
+    height: 15px;
+    background-color: var(--bergandy-bright-life);
+    border-radius: 50%;
+   }
+   /* the seek bar */
+   /* the duration */
+   #time{
+    text-align: center;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: var(--Beige-classic);
+   }
+   /* the duration */
+   /* the buttons */
+   .players{
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+   }
+   .players button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 19px;
+    color: var(--Brown-dark);
+    outline: none;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--Brown-mediam);
+    transition: 0.3s;
+    margin-bottom: 20px;
+   }
+   .players button:hover{
+    background-color: var(--Brown-bright);
+   }
+   /* the buttons */
+   /* the PlayList */
+   .playlist{
+    background-color: var(--Brown-mediam);
+    width: 80%;
+    margin: 10px auto;
+    border-radius: 25px;
+    box-shadow: 10px 10px 20px var(--Brown-bright);
+    cursor: pointer;
+    padding: 12px;
+    color: var(--Beige-classic);
+   }
+   .song-item{
+    font-size: 19px;
+    padding:10px 10px ;
+    transition: 0.3s;
+    font-family: var(--Zing);
+   }
+   .song-item:not(:last-child){
+    border-bottom: solid 1px var(--Brown-dark);
+   }
+   .song-item:hover{
+    background-color: var(--Brown-bright);
+    border-radius: 25px;
+   }
+   /* the PlayList */
+   /* the PlayList */
+   .next-page{
+    margin: 15px;
+   }
+   .next{
+    text-transform:uppercase;
+    text-decoration: none;
+    color: var(--Beige-classic);
+    padding: 10px;
+    text-align: center;
+    background-color: var(--Brown-dark);
+    border-radius: 20px;
+   }
+   /* the PlayList */
+   /* Music Player*/
+}
