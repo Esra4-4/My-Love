@@ -1,18 +1,18 @@
 @font-face {
     font-family: "Palsam";
-    src: url(/Fonts/ResolideSerif_PERSONAL_USE_ONLY.otf);
+    src: url("../Fonts/ResolideSerif_PERSONAL_USE_ONLY.otf");
 }
 @font-face{
     font-family: "Egza";
-    src: url(/Fonts/خط-الاجازة.ttf);
+    src: url("../Fonts/خط-الاجازة.ttf");
 }
 @font-face {
     font-family: "Zing";
-    src: url(/Fonts/ZingScriptRustSBDemo-Base.otf);
+    src: url("../Fonts/ZingScriptRustSBDemo-Base.otf");
 }
 @font-face {
     font-family: "Cheerful";
-    src: url(/Fonts/Cheerful\ Holiday.otf);
+    src: url("../Fonts/Cheerful Holiday.otf");
 }
 :root{
     /* Pallete Complete */

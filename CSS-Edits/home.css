@@ -1,18 +1,18 @@
 @font-face {
     font-family: "Palsam";
-    src: url(/Fonts/ResolideSerif_PERSONAL_USE_ONLY.otf);
+    src: url("../Fonts/ResolideSerif_PERSONAL_USE_ONLY.otf");
 }
 @font-face{
     font-family: "Egza";
-    src: url(/Fonts/خط-الاجازة.ttf);
+    src: url("../Fonts/خط-الاجازة.ttf");
 }
 @font-face {
     font-family: "Zing";
-    src: url(/Fonts/ZingScriptRustSBDemo-Base.otf);
+    src: url("../Fonts/ZingScriptRustSBDemo-Base.otf");
 }
 @font-face {
     font-family: "Cheerful";
-    src: url(/Fonts/Cheerful\ Holiday.otf);
+    src: url("../Fonts/Cheerful Holiday.otf");
 }
 :root{
     /* Pallete Complete */
@@ -60,7 +60,7 @@
         isolation: isolate;
         width: 100%;
         height: 100vh;
-        background: url(/Images/the\ blured\ one.jpg);
+        background: url("../Images/the blured one.jpg");
         background-size: contain;
     }
     /* =====================================The Landing================================= */
@@ -180,7 +180,7 @@
     /* =====================================The DateBetween Us================================= */
         .containersherats{
         overflow: hidden;
-        background-image: url(/Images/brown\ flowers.jpg);
+        background-image: url("../Images/brown flowers.jpg");
         background-size: cover;
         border-top:solid 3px var(--bergandy-normal) ;
         padding-bottom: 20px;
@@ -578,7 +578,7 @@
         height: 490px;
         border-top: solid var(--bergandy-normal) 3px;
         position: relative;
-        background-image:url(/Images/frame.jpeg);
+        background-image:url("../Images/frame.jpeg");
         background-size: contain;
         background-repeat: no-repeat;
     }

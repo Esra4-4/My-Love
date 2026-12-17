@@ -9,15 +9,15 @@ const image = document.getElementById("image");
 const playlist = document.querySelector(".playlist");
 
 const songs = [
-    {title : "100 Years", src : "./Audios/100 Years.m4a"},
-    {title : "Feel It", src : "./Audios/d4vd - Feel It.mp3"},
-    {title : "Her", src : "./Audios/her.mp3"},
-    {title : "ElBadla W Elfostan", src : "./Audios/herone.oga"},
-    {title : "9d Kan Le9a Fa7reya", src : "./Audios/hertwo.oga"},
-    {title : "Pretty", src : "./Audios/JVKE -  pretty.mp3"},
-    {title : "Mind Over Matter", src : "./Audios/Mind Over Matter - Young The Giant.mp3"},
-    {title : "Magnetic", src : "./Audios/The Bausa - Magnetic.m4a"},
-    {title : "This Is What Falling In Love Feels Like", src : "./Audios/this is what falling in love feels like.mp3"},
+    {title : "100 Years", src : "../Audios/100 Years.m4a"},
+    {title : "Feel It", src : "../Audios/d4vd - Feel It.mp3"},
+    {title : "Her", src : "../Audios/her.mp3"},
+    {title : "ElBadla W Elfostan", src : "../Audios/herone.oga"},
+    {title : "9d Kan Le9a Fa7reya", src : "../Audios/hertwo.oga"},
+    {title : "Pretty", src : "../Audios/JVKE -  pretty.mp3"},
+    {title : "Mind Over Matter", src : "../Audios/Mind Over Matter - Young The Giant.mp3"},
+    {title : "Magnetic", src : "../Audios/The Bausa - Magnetic.m4a"},
+    {title : "This Is What Falling In Love Feels Like", src : "../Audios/this is what falling in love feels like.mp3"},
 
 ]
 
